@@ -1,0 +1,17 @@
+export const Navbar = () => {
+  return (
+    <nav>
+        <ul className='flex gap-6 '>
+          <li>
+            <a className='hover:text-Cyan-500' href="#">Features</a>
+          </li>
+          <li>
+            <a className='hover:text-Cyan-500' href="#">Team</a>
+          </li>
+          <li>
+            <a className='hover:text-Cyan-500' href="#">Sign in</a>
+          </li>
+        </ul>
+      </nav>
+  )
+}
